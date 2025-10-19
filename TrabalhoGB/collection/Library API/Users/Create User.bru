@@ -1,0 +1,20 @@
+meta {
+  name: Create User
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:3000/users
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "Foo Bar",
+    "email": "foo.bar4@example.com",
+    "cpf": "000.111.222-36",
+    "address": "Rua das Flores, 100, Centro"
+  }
+}

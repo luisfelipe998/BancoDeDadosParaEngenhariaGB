@@ -1,0 +1,17 @@
+meta {
+  name: Return Loan
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:3000/loans/100/return
+  body: none
+  auth: none
+}
+
+body:json {
+  {
+    "title": "Clean Code"
+  }
+}

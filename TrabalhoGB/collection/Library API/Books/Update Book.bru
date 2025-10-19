@@ -1,0 +1,17 @@
+meta {
+  name: Update Book
+  type: http
+  seq: 6
+}
+
+put {
+  url: http://localhost:3000/books/7
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "title": "Clean Code"
+  }
+}
